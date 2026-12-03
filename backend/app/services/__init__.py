@@ -20,6 +20,10 @@ from app.services.contract_ship import ContractShipService
 from app.services.return_goods import ReturnGoodsService
 from app.services.performance import PerformanceService
 from app.services.urge import UrgeService
+from app.services.road_segment import RoadSegmentService
+from app.services.traffic_notice import TrafficNoticeService
+from app.services.detour import DetourService
+from app.services.unload_appointment import UnloadAppointmentService
 
 SERVICES: dict[str, BaseModuleService] = {
     "shipment": ShipmentService(),
@@ -40,6 +44,10 @@ SERVICES: dict[str, BaseModuleService] = {
     "return_goods": ReturnGoodsService(),
     "performance": PerformanceService(),
     "urge": UrgeService(),
+    "road_segment": RoadSegmentService(),
+    "traffic_notice": TrafficNoticeService(),
+    "detour": DetourService(),
+    "unload_appointment": UnloadAppointmentService(),
 }
 
 

@@ -544,6 +544,10 @@ class TestServicesRealDB(unittest.TestCase):
         from app.services.return_goods import ReturnGoodsService
         from app.services.performance import PerformanceService
         from app.services.urge import UrgeService
+        from app.services.road_segment import RoadSegmentService
+        from app.services.traffic_notice import TrafficNoticeService
+        from app.services.detour import DetourService
+        from app.services.unload_appointment import UnloadAppointmentService
 
         services = [
             ShipmentService(), CarrierService(), BidService(), MatchService(),
@@ -551,6 +555,8 @@ class TestServicesRealDB(unittest.TestCase):
             IncidentService(), SettlementService(), RatingService(), RouteService(),
             CargoAuditService(), InsuranceService(), ContractShipService(),
             ReturnGoodsService(), PerformanceService(), UrgeService(),
+            RoadSegmentService(), TrafficNoticeService(), DetourService(),
+            UnloadAppointmentService(),
         ]
         for svc in services:
             self.assertTrue(hasattr(svc, "ACTION_RULES"))
